@@ -1,0 +1,585 @@
+{
+  "success": true,
+  "error": null,
+  "stdout": "{\n  \"configs\": [\n    {\n      \"automock\": false,\n      \"cache\": true,\n      \"cacheDirectory\": \"/tmp/jest_rs\",\n      \"clearMocks\": false,\n      \"collectCoverageFrom\": [],\n      \"coverageDirectory\": \"/home/sikandar/work/test_projects/impact_mock/coverage\",\n      \"coveragePathIgnorePatterns\": [\n        \"/node_modules/\"\n      ],\n      \"coverageReporters\": [\n        \"lcov\",\n        \"json\"\n      ],\n      \"cwd\": \"/home/sikandar/work/test_projects/impact_mock\",\n      \"detectLeaks\": false,\n      \"detectOpenHandles\": false,\n      \"errorOnDeprecated\": false,\n      \"extensionsToTreatAsEsm\": [],\n      \"fakeTimers\": {\n        \"enableGlobally\": false\n      },\n      \"forceCoverageMatch\": [],\n      \"globals\": {},\n      \"haste\": {\n        \"computeSha1\": false,\n        \"enableSymlinks\": false,\n        \"forceNodeFilesystemAPI\": true,\n        \"throwOnModuleCollision\": false\n      },\n      \"id\": \"8a334cff5488ffc9938e6969aa0070b3\",\n      \"injectGlobals\": true,\n      \"moduleDirectories\": [\n        \"node_modules\"\n      ],\n      \"moduleFileExtensions\": [\n        \"js\",\n        \"mjs\",\n        \"cjs\",\n        \"jsx\",\n        \"ts\",\n        \"mts\",\n        \"cts\",\n        \"tsx\",\n        \"json\",\n        \"node\"\n      ],\n      \"moduleNameMapper\": [],\n      \"modulePathIgnorePatterns\": [],\n      \"openHandlesTimeout\": 1000,\n      \"prettierPath\": \"prettier\",\n      \"resetMocks\": false,\n      \"resetModules\": false,\n      \"restoreMocks\": false,\n      \"rootDir\": \"/home/sikandar/work/test_projects/impact_mock\",\n      \"roots\": [\n        \"/home/sikandar/work/test_projects/impact_mock\"\n      ],\n      \"runner\": \"/home/sikandar/work/test_projects/impact_mock/node_modules/jest-runner/build/index.js\",\n      \"sandboxInjectedGlobals\": [],\n      \"setupFiles\": [],\n      \"setupFilesAfterEnv\": [\n        \"/home/sikandar/work/test_projects/impact_mock/jest.setup.ts\"\n      ],\n      \"skipFilter\": false,\n      \"slowTestThreshold\": 5,\n      \"snapshotFormat\": {\n        \"escapeString\": false,\n        \"printBasicPrototype\": false\n      },\n      \"snapshotSerializers\": [],\n      \"testEnvironment\": \"/home/sikandar/work/test_projects/impact_mock/node_modules/jest-environment-node/build/index.js\",\n      \"testEnvironmentOptions\": {},\n      \"testLocationInResults\": false,\n      \"testMatch\": [\n        \"**/tests/**/*.steps.ts\"\n      ],\n      \"testPathIgnorePatterns\": [\n        \"/node_modules/\"\n      ],\n      \"testRegex\": [],\n      \"testRunner\": \"/home/sikandar/work/test_projects/impact_mock/node_modules/jest-circus/build/runner.js\",\n      \"transform\": [\n        [\n          \"^.+.ts$\",\n          \"/home/sikandar/work/test_projects/impact_mock/node_modules/ts-jest/dist/index.js\",\n          {}\n        ],\n        [\n          \"^.+\\\\.tsx?$\",\n          \"/home/sikandar/work/test_projects/impact_mock/node_modules/ts-jest/dist/index.js\",\n          {}\n        ]\n      ],\n      \"transformIgnorePatterns\": [\n        \"/node_modules/\",\n        \"\\\\.pnp\\\\.[^\\\\/]+$\"\n      ],\n      \"waitForUnhandledRejections\": false,\n      \"watchPathIgnorePatterns\": []\n    }\n  ],\n  \"globalConfig\": {\n    \"bail\": 0,\n    \"changedFilesWithAncestor\": false,\n    \"ci\": false,\n    \"collectCoverage\": true,\n    \"collectCoverageFrom\": [],\n    \"coverageDirectory\": \"/home/sikandar/work/test_projects/impact_mock/coverage\",\n    \"coverageProvider\": \"babel\",\n    \"coverageReporters\": [\n      \"lcov\",\n      \"json\"\n    ],\n    \"detectLeaks\": false,\n    \"detectOpenHandles\": false,\n    \"errorOnDeprecated\": false,\n    \"expand\": false,\n    \"findRelatedTests\": false,\n    \"forceExit\": false,\n    \"json\": true,\n    \"lastCommit\": false,\n    \"listTests\": false,\n    \"logHeapUsage\": false,\n    \"maxConcurrency\": 5,\n    \"maxWorkers\": 11,\n    \"noStackTrace\": false,\n    \"nonFlagArgs\": [\n      \"src/pages/fileName.tsx\"\n    ],\n    \"notify\": false,\n    \"notifyMode\": \"failure-change\",\n    \"onlyChanged\": false,\n    \"onlyFailures\": false,\n    \"openHandlesTimeout\": 1000,\n    \"outputFile\": \"/home/sikandar/work/test_projects/impact_mock/coverage-report.json\",\n    \"passWithNoTests\": true,\n    \"projects\": [],\n    \"rootDir\": \"/home/sikandar/work/test_projects/impact_mock\",\n    \"runInBand\": false,\n    \"runTestsByPath\": false,\n    \"seed\": 1352117438,\n    \"skipFilter\": false,\n    \"snapshotFormat\": {\n      \"escapeString\": false,\n      \"printBasicPrototype\": false\n    },\n    \"testFailureExitCode\": 1,\n    \"testPathPatterns\": [\n      \"src/pages/fileName.tsx\"\n    ],\n    \"testSequencer\": \"/home/sikandar/work/test_projects/impact_mock/node_modules/@jest/test-sequencer/build/index.js\",\n    \"updateSnapshot\": \"new\",\n    \"useStderr\": true,\n    \"waitForUnhandledRejections\": false,\n    \"watch\": false,\n    \"watchAll\": false,\n    \"watchman\": true,\n    \"workerThreads\": false\n  },\n  \"version\": \"30.0.2\"\n}\n",
+  "coverage": {
+    "numFailedTestSuites": 2,
+    "numFailedTests": 1,
+    "numPassedTestSuites": 0,
+    "numPassedTests": 6,
+    "numPendingTestSuites": 0,
+    "numPendingTests": 0,
+    "numRuntimeErrorTestSuites": 1,
+    "numTodoTests": 0,
+    "numTotalTestSuites": 2,
+    "numTotalTests": 7,
+    "openHandles": [],
+    "snapshot": {
+      "added": 0,
+      "didUpdate": false,
+      "failure": false,
+      "filesAdded": 0,
+      "filesRemoved": 0,
+      "filesRemovedList": [],
+      "filesUnmatched": 0,
+      "filesUpdated": 0,
+      "matched": 0,
+      "total": 0,
+      "unchecked": 0,
+      "uncheckedKeysByFile": [],
+      "unmatched": 0,
+      "updated": 0
+    },
+    "startTime": 1753038486514,
+    "success": false,
+    "testResults": [
+      {
+        "assertionResults": [
+          {
+            "ancestorTitles": [
+              "Target Function Classification"
+            ],
+            "duration": 15,
+            "failing": false,
+            "failureDetails": [
+              {
+                "matcherResult": {
+                  "actual": "one",
+                  "expected": "negative",
+                  "message": "expect(received).toBe(expected) // Object.is equality\n\nExpected: \"negative\"\nReceived: \"one\"",
+                  "name": "toBe",
+                  "pass": false
+                }
+              }
+            ],
+            "failureMessages": [
+              "Error: Failing step: \"it should return \"negative\"\"\n\nStep arguments: []\n\nError: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"negative\"\nReceived: \"one\"\n    at Object.stepFunction (/home/sikandar/work/test_projects/impact_mock/tests/test-steps/fileName.steps.ts:64:28)\n    at /home/sikandar/work/test_projects/impact_mock/node_modules/jest-cucumber/src/feature-definition-creation.ts:220:45\n    at step (/home/sikandar/work/test_projects/impact_mock/node_modules/jest-cucumber/dist/src/feature-definition-creation.js:33:23)\n    at Object.next (/home/sikandar/work/test_projects/impact_mock/node_modules/jest-cucumber/dist/src/feature-definition-creation.js:14:53)\n    at /home/sikandar/work/test_projects/impact_mock/node_modules/jest-cucumber/dist/src/feature-definition-creation.js:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (/home/sikandar/work/test_projects/impact_mock/node_modules/jest-cucumber/dist/src/feature-definition-creation.js:4:12)\n    at /home/sikandar/work/test_projects/impact_mock/node_modules/jest-cucumber/src/feature-definition-creation.ts:207:21\n    at processTicksAndRejections (node:internal/process/task_queues:95:5)"
+            ],
+            "fullName": "Target Function Classification Classify negative numbers",
+            "invocations": 1,
+            "location": null,
+            "numPassingAsserts": 0,
+            "retryReasons": [],
+            "startAt": 1753038492864,
+            "status": "failed",
+            "title": "Classify negative numbers"
+          },
+          {
+            "ancestorTitles": [
+              "Target Function Classification"
+            ],
+            "duration": 1,
+            "failing": false,
+            "failureDetails": [],
+            "failureMessages": [],
+            "fullName": "Target Function Classification Classify zero",
+            "invocations": 1,
+            "location": null,
+            "numPassingAsserts": 1,
+            "retryReasons": [],
+            "startAt": 1753038492896,
+            "status": "passed",
+            "title": "Classify zero"
+          },
+          {
+            "ancestorTitles": [
+              "Target Function Classification"
+            ],
+            "duration": 1,
+            "failing": false,
+            "failureDetails": [],
+            "failureMessages": [],
+            "fullName": "Target Function Classification Classify one",
+            "invocations": 1,
+            "location": null,
+            "numPassingAsserts": 1,
+            "retryReasons": [],
+            "startAt": 1753038492897,
+            "status": "passed",
+            "title": "Classify one"
+          },
+          {
+            "ancestorTitles": [
+              "Target Function Classification"
+            ],
+            "duration": 5,
+            "failing": false,
+            "failureDetails": [],
+            "failureMessages": [],
+            "fullName": "Target Function Classification Classify two",
+            "invocations": 1,
+            "location": null,
+            "numPassingAsserts": 1,
+            "retryReasons": [],
+            "startAt": 1753038492898,
+            "status": "passed",
+            "title": "Classify two"
+          },
+          {
+            "ancestorTitles": [
+              "Target Function Classification"
+            ],
+            "duration": 1,
+            "failing": false,
+            "failureDetails": [],
+            "failureMessages": [],
+            "fullName": "Target Function Classification Classify small numbers",
+            "invocations": 1,
+            "location": null,
+            "numPassingAsserts": 1,
+            "retryReasons": [],
+            "startAt": 1753038492903,
+            "status": "passed",
+            "title": "Classify small numbers"
+          },
+          {
+            "ancestorTitles": [
+              "Target Function Classification"
+            ],
+            "duration": 1,
+            "failing": false,
+            "failureDetails": [],
+            "failureMessages": [],
+            "fullName": "Target Function Classification Classify medium numbers",
+            "invocations": 1,
+            "location": null,
+            "numPassingAsserts": 1,
+            "retryReasons": [],
+            "startAt": 1753038492904,
+            "status": "passed",
+            "title": "Classify medium numbers"
+          },
+          {
+            "ancestorTitles": [
+              "Target Function Classification"
+            ],
+            "duration": 0,
+            "failing": false,
+            "failureDetails": [],
+            "failureMessages": [],
+            "fullName": "Target Function Classification Classify large numbers",
+            "invocations": 1,
+            "location": null,
+            "numPassingAsserts": 1,
+            "retryReasons": [],
+            "startAt": 1753038492905,
+            "status": "passed",
+            "title": "Classify large numbers"
+          }
+        ],
+        "endTime": 1753038492929,
+        "message": "  ● Target Function Classification › Classify negative numbers\n\n    Failing step: \"it should return \"negative\"\"\n\n    Step arguments: []\n\n    Error: expect(received).toBe(expected) // Object.is equality\n\n    Expected: \"negative\"\n    Received: \"one\"\n\n      62 |\n      63 |     then('it should return \"negative\"', () => {\n    > 64 |       expect(directResult).toBe('negative');\n         |                            ^\n      65 |     });\n      66 |   });\n      67 |\n\n      at Object.stepFunction (tests/test-steps/fileName.steps.ts:64:28)\n      at node_modules/jest-cucumber/src/feature-definition-creation.ts:220:45\n      at step (node_modules/jest-cucumber/dist/src/feature-definition-creation.js:33:23)\n      at Object.next (node_modules/jest-cucumber/dist/src/feature-definition-creation.js:14:53)\n      at node_modules/jest-cucumber/dist/src/feature-definition-creation.js:8:71\n      at __awaiter (node_modules/jest-cucumber/dist/src/feature-definition-creation.js:4:12)\n      at node_modules/jest-cucumber/src/feature-definition-creation.ts:207:21\n",
+        "name": "/home/sikandar/work/test_projects/impact_mock/tests/test-steps/fileName.steps.ts",
+        "startTime": 1753038487707,
+        "status": "failed",
+        "summary": ""
+      },
+      {
+        "assertionResults": [],
+        "coverage": {},
+        "endTime": 1753038493559,
+        "message": "  ● Test suite failed to run\n\n    Playwright Test did not expect test.use() to be called here.\n    Most common reasons include:\n    - You are calling test.use() in a configuration file.\n    - You are calling test.use() in a file that is imported by the configuration file.\n    - You have two different versions of @playwright/test. This usually happens\n      when one of the dependencies in your package.json depends on @playwright/test.\n\n      10 |\n      11 | // Move this test.use block here, outside defineFeature\n    > 12 | test.use({\n         |      ^\n      13 |   // This provides the Playwright page object to your steps\n      14 |   page: ({ page }, use) => use(page),\n      15 | });\n\n      at TestTypeImpl._currentSuite (node_modules/playwright/lib/common/testType.js:74:13)\n      at TestTypeImpl._use (node_modules/playwright/lib/common/testType.js:229:24)\n      at Function.use (node_modules/playwright/lib/transform/transform.js:275:12)\n      at Object.<anonymous> (tests/test-steps/fileNamep.steps.ts:12:6)\n",
+        "name": "/home/sikandar/work/test_projects/impact_mock/tests/test-steps/fileNamep.steps.ts",
+        "startTime": 1753038493559,
+        "status": "failed",
+        "summary": ""
+      }
+    ],
+    "wasInterrupted": false,
+    "coverageMap": {
+      "/home/sikandar/work/test_projects/impact_mock/src/pages/fileName.tsx": {
+        "path": "/home/sikandar/work/test_projects/impact_mock/src/pages/fileName.tsx",
+        "statementMap": {
+          "0": {
+            "start": {
+              "line": 1,
+              "column": 0
+            },
+            "end": {
+              "line": 1,
+              "column": 16
+            }
+          },
+          "1": {
+            "start": {
+              "line": 2,
+              "column": 4
+            },
+            "end": {
+              "line": 4,
+              "column": 5
+            }
+          },
+          "2": {
+            "start": {
+              "line": 3,
+              "column": 6
+            },
+            "end": {
+              "line": 3,
+              "column": 24
+            }
+          },
+          "3": {
+            "start": {
+              "line": 6,
+              "column": 4
+            },
+            "end": {
+              "line": 8,
+              "column": 5
+            }
+          },
+          "4": {
+            "start": {
+              "line": 7,
+              "column": 6
+            },
+            "end": {
+              "line": 7,
+              "column": 20
+            }
+          },
+          "5": {
+            "start": {
+              "line": 10,
+              "column": 4
+            },
+            "end": {
+              "line": 12,
+              "column": 5
+            }
+          },
+          "6": {
+            "start": {
+              "line": 11,
+              "column": 6
+            },
+            "end": {
+              "line": 11,
+              "column": 19
+            }
+          },
+          "7": {
+            "start": {
+              "line": 14,
+              "column": 4
+            },
+            "end": {
+              "line": 16,
+              "column": 5
+            }
+          },
+          "8": {
+            "start": {
+              "line": 15,
+              "column": 6
+            },
+            "end": {
+              "line": 15,
+              "column": 19
+            }
+          },
+          "9": {
+            "start": {
+              "line": 18,
+              "column": 4
+            },
+            "end": {
+              "line": 20,
+              "column": 5
+            }
+          },
+          "10": {
+            "start": {
+              "line": 19,
+              "column": 6
+            },
+            "end": {
+              "line": 19,
+              "column": 28
+            }
+          },
+          "11": {
+            "start": {
+              "line": 22,
+              "column": 4
+            },
+            "end": {
+              "line": 24,
+              "column": 5
+            }
+          },
+          "12": {
+            "start": {
+              "line": 23,
+              "column": 6
+            },
+            "end": {
+              "line": 23,
+              "column": 29
+            }
+          },
+          "13": {
+            "start": {
+              "line": 26,
+              "column": 4
+            },
+            "end": {
+              "line": 26,
+              "column": 26
+            }
+          }
+        },
+        "fnMap": {
+          "0": {
+            "name": "target_function",
+            "decl": {
+              "start": {
+                "line": 1,
+                "column": 16
+              },
+              "end": {
+                "line": 1,
+                "column": 31
+              }
+            },
+            "loc": {
+              "start": {
+                "line": 1,
+                "column": 45
+              },
+              "end": {
+                "line": 27,
+                "column": 3
+              }
+            }
+          }
+        },
+        "branchMap": {
+          "0": {
+            "loc": {
+              "start": {
+                "line": 2,
+                "column": 4
+              },
+              "end": {
+                "line": 4,
+                "column": 5
+              }
+            },
+            "type": "if",
+            "locations": [
+              {
+                "start": {
+                  "line": 2,
+                  "column": 4
+                },
+                "end": {
+                  "line": 4,
+                  "column": 5
+                }
+              },
+              {
+                "start": {},
+                "end": {}
+              }
+            ]
+          },
+          "1": {
+            "loc": {
+              "start": {
+                "line": 6,
+                "column": 4
+              },
+              "end": {
+                "line": 8,
+                "column": 5
+              }
+            },
+            "type": "if",
+            "locations": [
+              {
+                "start": {
+                  "line": 6,
+                  "column": 4
+                },
+                "end": {
+                  "line": 8,
+                  "column": 5
+                }
+              },
+              {
+                "start": {},
+                "end": {}
+              }
+            ]
+          },
+          "2": {
+            "loc": {
+              "start": {
+                "line": 10,
+                "column": 4
+              },
+              "end": {
+                "line": 12,
+                "column": 5
+              }
+            },
+            "type": "if",
+            "locations": [
+              {
+                "start": {
+                  "line": 10,
+                  "column": 4
+                },
+                "end": {
+                  "line": 12,
+                  "column": 5
+                }
+              },
+              {
+                "start": {},
+                "end": {}
+              }
+            ]
+          },
+          "3": {
+            "loc": {
+              "start": {
+                "line": 14,
+                "column": 4
+              },
+              "end": {
+                "line": 16,
+                "column": 5
+              }
+            },
+            "type": "if",
+            "locations": [
+              {
+                "start": {
+                  "line": 14,
+                  "column": 4
+                },
+                "end": {
+                  "line": 16,
+                  "column": 5
+                }
+              },
+              {
+                "start": {},
+                "end": {}
+              }
+            ]
+          },
+          "4": {
+            "loc": {
+              "start": {
+                "line": 18,
+                "column": 4
+              },
+              "end": {
+                "line": 20,
+                "column": 5
+              }
+            },
+            "type": "if",
+            "locations": [
+              {
+                "start": {
+                  "line": 18,
+                  "column": 4
+                },
+                "end": {
+                  "line": 20,
+                  "column": 5
+                }
+              },
+              {
+                "start": {},
+                "end": {}
+              }
+            ]
+          },
+          "5": {
+            "loc": {
+              "start": {
+                "line": 22,
+                "column": 4
+              },
+              "end": {
+                "line": 24,
+                "column": 5
+              }
+            },
+            "type": "if",
+            "locations": [
+              {
+                "start": {
+                  "line": 22,
+                  "column": 4
+                },
+                "end": {
+                  "line": 24,
+                  "column": 5
+                }
+              },
+              {
+                "start": {},
+                "end": {}
+              }
+            ]
+          }
+        },
+        "s": {
+          "0": 1,
+          "1": 7,
+          "2": 0,
+          "3": 7,
+          "4": 1,
+          "5": 6,
+          "6": 2,
+          "7": 4,
+          "8": 1,
+          "9": 3,
+          "10": 1,
+          "11": 2,
+          "12": 1,
+          "13": 1
+        },
+        "f": {
+          "0": 7
+        },
+        "b": {
+          "0": [
+            0,
+            7
+          ],
+          "1": [
+            1,
+            6
+          ],
+          "2": [
+            2,
+            4
+          ],
+          "3": [
+            1,
+            3
+          ],
+          "4": [
+            1,
+            2
+          ],
+          "5": [
+            1,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "step": "fileName",
+  "timestamp": "2025-08-02T07:26:05.091Z"
+}

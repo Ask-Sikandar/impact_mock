@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const login_controller_1 = require("../controllers/login.controller");
+const signup_controller_1 = require("../controllers/signup.controller");
+const forgotPassword_controller_1 = require("../controllers/forgotPassword.controller");
+const router = (0, express_1.Router)();
+router.post('/login', login_controller_1.loginController);
+router.post('/signup', signup_controller_1.signupController);
+router.post('/forgot-password', forgotPassword_controller_1.forgotPasswordController);
+exports.default = router;
